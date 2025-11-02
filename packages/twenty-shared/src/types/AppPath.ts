@@ -24,6 +24,15 @@ export enum AppPath {
   RecordIndexPage = '/objects/:objectNamePlural',
   RecordShowPage = '/object/:objectNameSingular/:objectRecordId',
 
+  // SDR Firm
+  SdrIcps = '/sdr/icps',
+  SdrIcpDetail = '/sdr/icps/:id',
+  SdrProspecting = '/sdr/prospecting',
+  SdrProspectingJob = '/sdr/prospecting/:id',
+  SdrApprovals = '/sdr/approvals',
+  SdrSequences = '/sdr/sequences',
+  SdrActivity = '/sdr/activity',
+
   Settings = `settings`,
   SettingsCatchAll = `/${Settings}/*`,
   Developers = `developers`,

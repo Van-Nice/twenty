@@ -9,6 +9,13 @@ import { DefaultLayout } from '@/ui/layout/page/components/DefaultLayout';
 import { AppPath } from 'twenty-shared/types';
 
 import {
+  ActivityPage,
+  ApprovalQueuePage,
+  IcpListPage,
+  ProspectingPage,
+  SequenceDecisionsPage,
+} from '@/sdr-firm';
+import {
   createBrowserRouter,
   createRoutesFromElements,
   Route,
@@ -72,6 +79,15 @@ export const useCreateAppRouter = (
               />
             }
           />
+          {/* SDR Firm Routes */}
+          <Route path={AppPath.SdrIcps} element={<IcpListPage />} />
+          <Route path={AppPath.SdrProspecting} element={<ProspectingPage />} />
+          <Route path={AppPath.SdrApprovals} element={<ApprovalQueuePage />} />
+          <Route
+            path={AppPath.SdrSequences}
+            element={<SequenceDecisionsPage />}
+          />
+          <Route path={AppPath.SdrActivity} element={<ActivityPage />} />
           <Route path={AppPath.NotFoundWildcard} element={<NotFound />} />
         </Route>
         <Route element={<BlankLayout />}>

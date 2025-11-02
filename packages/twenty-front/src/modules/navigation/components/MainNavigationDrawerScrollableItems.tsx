@@ -2,6 +2,7 @@ import { CurrentWorkspaceMemberFavoritesFolders } from '@/favorites/components/C
 import { WorkspaceFavorites } from '@/favorites/components/WorkspaceFavorites';
 import { NavigationDrawerOpenedSection } from '@/object-metadata/components/NavigationDrawerOpenedSection';
 import { RemoteNavigationDrawerSection } from '@/object-metadata/components/RemoteNavigationDrawerSection';
+import { SdrNavigationSection } from '@/sdr-firm';
 import styled from '@emotion/styled';
 
 const StyledScrollableItemsContainer = styled.div`
@@ -16,6 +17,7 @@ export const MainNavigationDrawerScrollableItems = () => {
       <NavigationDrawerOpenedSection />
       <CurrentWorkspaceMemberFavoritesFolders />
       <WorkspaceFavorites />
+      <SdrNavigationSection />
       <RemoteNavigationDrawerSection />
     </StyledScrollableItemsContainer>
   );
